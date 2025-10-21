@@ -1,0 +1,74 @@
+.messages {
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px 32px 32px 131px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+
+  @media (max-width: 768px) {
+    justify-content: center;
+    padding: 10px;
+  }
+
+  .container {
+    max-width: 500px;
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    position: relative;
+    background-color: #1e293b;
+    color: #fff;
+    flex-wrap: wrap;
+
+    .block {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+
+      .user {
+        max-width: 60px;
+        width: 100%;
+        border-radius: 30px;
+      }
+
+      .info {
+        .title {
+          font-family: Montserrat, system-ui, sans-serif;
+        }
+
+        .text {
+          font-style: italic;
+        }
+      }
+    }
+
+    .round {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      color: #fff;
+      font-weight: 900;
+      background-color: #ef4444;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: absolute;
+      top: -10px;
+      right: -10px;
+    }
+
+    .link {
+    }
+  }
+}
